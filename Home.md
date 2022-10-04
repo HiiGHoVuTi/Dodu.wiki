@@ -3,7 +3,7 @@
 Here you may learn how to install and use Dodu !
 
 ## Installation
-*coming soon*
+you can find the executables on the [releases page](https://github.com/HiiGHoVuTi/Dodu/releases). The `Dodu` file is all you need to use the language.
 
 ## Usage
 
@@ -13,7 +13,7 @@ a more detailed page is in the works, but here is a quick rundown.
 
 start your Dodu journey by typing the `dodu repl` command
 ```hs
-$ dodu repl
+$ Dodu repl
 Dodu>
 ```
 you can evaluate simple expressions and autocomplete using \<tab>
