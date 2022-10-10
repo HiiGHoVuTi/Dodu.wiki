@@ -36,7 +36,7 @@ Dodu> iota 10
 
 ### The Basics
 The Dodu syntax is just a RPN calculator with a few extra features. Let's list them:
-#### - RPN Parsing
+#### - PN (lispy) Parsing
 ```hs
 -- 1 + (3 * 4)
 + 1 (* 3 4)
